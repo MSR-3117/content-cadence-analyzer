@@ -1,0 +1,6 @@
+# Content Cadence Entropy Analyzer
+# No external dependencies required - uses Python standard library only
+# Python 3.10+ required
+
+# Development dependencies (optional)
+pytest>=7.0.0

@@ -1,0 +1,77 @@
+[
+    {
+        "timestamp": "2024-01-01T09:00:00Z",
+        "platform": "linkedin",
+        "account_id": "demo-account"
+    },
+    {
+        "timestamp": "2024-01-02T09:15:00Z",
+        "platform": "linkedin",
+        "account_id": "demo-account"
+    },
+    {
+        "timestamp": "2024-01-03T14:30:00Z",
+        "platform": "linkedin",
+        "account_id": "demo-account"
+    },
+    {
+        "timestamp": "2024-01-05T09:00:00Z",
+        "platform": "linkedin",
+        "account_id": "demo-account"
+    },
+    {
+        "timestamp": "2024-01-08T09:00:00Z",
+        "platform": "linkedin",
+        "account_id": "demo-account"
+    },
+    {
+        "timestamp": "2024-01-09T09:00:00Z",
+        "platform": "linkedin",
+        "account_id": "demo-account"
+    },
+    {
+        "timestamp": "2024-01-10T09:00:00Z",
+        "platform": "linkedin",
+        "account_id": "demo-account"
+    },
+    {
+        "timestamp": "2024-01-11T09:00:00Z",
+        "platform": "linkedin",
+        "account_id": "demo-account"
+    },
+    {
+        "timestamp": "2024-01-12T09:00:00Z",
+        "platform": "linkedin",
+        "account_id": "demo-account"
+    },
+    {
+        "timestamp": "2024-01-15T09:00:00Z",
+        "platform": "linkedin",
+        "account_id": "demo-account"
+    },
+    {
+        "timestamp": "2024-01-16T09:00:00Z",
+        "platform": "instagram",
+        "account_id": "demo-account"
+    },
+    {
+        "timestamp": "2024-01-17T15:00:00Z",
+        "platform": "instagram",
+        "account_id": "demo-account"
+    },
+    {
+        "timestamp": "2024-01-18T09:00:00Z",
+        "platform": "instagram",
+        "account_id": "demo-account"
+    },
+    {
+        "timestamp": "2024-01-19T12:00:00Z",
+        "platform": "x",
+        "account_id": "demo-account"
+    },
+    {
+        "timestamp": "2024-01-20T18:00:00Z",
+        "platform": "x",
+        "account_id": "demo-account"
+    }
+]
